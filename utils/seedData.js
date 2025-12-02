@@ -14,7 +14,7 @@ const seedData = async () => {
     // Create rooms
     const rooms = await Room.insertMany([
       {
-        number: '101',
+        number: '21',
         type: 'single',
         price: 100,
         status: 'available',
@@ -22,7 +22,7 @@ const seedData = async () => {
         amenities: ['WiFi', 'TV'],
       },
       {
-        number: '102',
+        number: '22',
         type: 'double',
         price: 150,
         status: 'available',
@@ -30,7 +30,7 @@ const seedData = async () => {
         amenities: ['WiFi', 'TV', 'Mini Bar'],
       },
       {
-        number: '103',
+        number: '23',
         type: 'suite',
         price: 300,
         status: 'available',
@@ -38,7 +38,7 @@ const seedData = async () => {
         amenities: ['WiFi', 'TV', 'Mini Bar', 'Jacuzzi'],
       },
       {
-        number: '201',
+        number: '31',
         type: 'single',
         price: 100,
         status: 'available',
@@ -46,7 +46,7 @@ const seedData = async () => {
         amenities: ['WiFi', 'TV'],
       },
       {
-        number: '202',
+        number: '32',
         type: 'double',
         price: 150,
         status: 'occupied',
@@ -54,7 +54,7 @@ const seedData = async () => {
         amenities: ['WiFi', 'TV', 'Mini Bar'],
       },
       {
-        number: '203',
+        number: '33',
         type: 'deluxe',
         price: 250,
         status: 'available',
@@ -62,7 +62,7 @@ const seedData = async () => {
         amenities: ['WiFi', 'TV', 'Mini Bar', 'Balcony'],
       },
       {
-        number: '301',
+        number: '34',
         type: 'suite',
         price: 350,
         status: 'available',
@@ -70,7 +70,7 @@ const seedData = async () => {
         amenities: ['WiFi', 'TV', 'Mini Bar', 'Jacuzzi', 'Kitchen'],
       },
       {
-        number: '302',
+        number: '35',
         type: 'deluxe',
         price: 250,
         status: 'maintenance',
@@ -84,26 +84,26 @@ const seedData = async () => {
     // Create guests
     const guests = await Guest.insertMany([
       {
-        name: 'Juan Carlos',
-        email: 'juan.carlos@email.com',
+        name: 'Juan Bausti',
+        email: 'juan.bausti@email.com',
         phone: '+1234567890',
-        address: 'Biologico, Davao City',
+        address: '123 Main St, New York',
       },
       {
         name: 'Jane Yap',
         email: 'jane.yap@email.com',
         phone: '+1234567891',
-        address: 'Bulan, Sorsogon',
+        address: '456 Oak Ave, Los Angeles',
       },
       {
         name: 'Bob Ong',
         email: 'bob.ong@email.com',
         phone: '+1234567892',
-        address: 'United City, Manila',
+        address: '789 Pine Rd, Chicago',
       },
       {
-        name: 'Alice Madrigal',
-        email: 'alice.madrigal@email.com',
+        name: 'Alice Wis',
+        email: 'alice.wis@email.com',
         phone: '+1234567893',
         address: '321 Elm St, Houston',
       },
@@ -111,7 +111,7 @@ const seedData = async () => {
         name: 'Charlie Puth',
         email: 'charlie.puth@email.com',
         phone: '+1234567894',
-        address: 'Bacon St, Los Angeles',
+        address: '654 Maple Dr, Phoenix',
       },
     ]);
 
